@@ -34,7 +34,7 @@ Built by **[Beowulf Interactive](https://beowulfinteractive.co.uk)** (UK Indie G
 1. Open **AI Edge Gallery > Agent Skills > Skills > (+) > Load skill from URL**.
 2. Paste this URL and confirm:
    ```text
-   https://${USER}.github.io/ai-edge-gallery-export-pdf/export-pdf
+   https://TheRealBeowulf.github.io/ai-edge-gallery-export-pdf/export-pdf
    ```
 3. Toggle `export-pdf` on in the **Skills** chip before sending an export prompt.
 

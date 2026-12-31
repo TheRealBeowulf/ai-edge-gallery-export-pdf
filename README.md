@@ -30,6 +30,16 @@ Built by **[Beowulf Interactive](https://beowulfinteractive.co.uk)** (UK Indie G
 
 ## Installation (Android)
 
+### Option A: Load directly from URL (Fastest)
+1. Open **AI Edge Gallery > Agent Skills > Skills > (+) > Load skill from URL**.
+2. Paste this URL and confirm:
+   ```text
+   https://${USER}.github.io/ai-edge-gallery-export-pdf/export-pdf
+   ```
+3. Toggle `export-pdf` on in the **Skills** chip before sending an export prompt.
+
+### Option B: Import local zip
+
 1. Download `export-pdf-v1.0.0.zip` from the [Releases](../../releases) tab and extract it on your phone (for example into `/sdcard/Download/export-pdf/`).
 2. Open **AI Edge Gallery > Agent Skills > Skills > (+) > Import local skill**.
 3. Select the `export-pdf` folder (the directory directly containing `SKILL.md`).
